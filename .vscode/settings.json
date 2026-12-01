@@ -1,0 +1,6 @@
+{
+  // Use the devenv toolchain rather than whatever is on the global PATH.
+  "rust-analyzer.server.path": "${workspaceFolder}/.devenv/profile/bin/rust-analyzer",
+  // Reload extensions when the direnv environment changes (e.g. after editing devenv.nix).
+  "direnv.restart.automatic": true
+}
