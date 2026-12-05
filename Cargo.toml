@@ -9,3 +9,4 @@ name = "advent_of_code"
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }
 itertools = "0.15.0"
+regex = "1.13.2"
